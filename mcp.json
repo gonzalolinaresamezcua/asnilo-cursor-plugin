@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "asnilo": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/dist/index.cjs"
+      ],
+      "env": {
+        "ASNILO_API_KEY": "${ASNILO_API_KEY}",
+        "ASNILO_API_URL": "${ASNILO_API_URL}"
+      }
+    }
+  }
+}

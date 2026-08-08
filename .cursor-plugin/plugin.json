@@ -1,0 +1,42 @@
+{
+  "name": "asnilo",
+  "displayName": "ASNILO",
+  "version": "0.1.0",
+  "description": "Publica aplicaciones PHP, Node.js y Python desde Cursor en una URL pública de ASNILO.",
+  "author": {
+    "name": "Digitacode",
+    "email": "gonzalolinaresamezcua@gmail.com"
+  },
+  "homepage": "https://digitacode.es",
+  "repository": "https://github.com/gonzalolinaresamezcua/asnilo-cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "deployment",
+    "hosting",
+    "php",
+    "nodejs",
+    "python",
+    "sqlite",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "ASNILO_API_KEY": {
+        "type": "string",
+        "title": "ASNILO API key",
+        "description": "API key asn_... creada en el panel de ASNILO."
+      },
+      "ASNILO_API_URL": {
+        "type": "string",
+        "title": "ASNILO API URL",
+        "description": "URL de la API. Conserva el valor predeterminado salvo que uses staging.",
+        "default": "https://api.asnilo.com"
+      }
+    },
+    "required": [
+      "ASNILO_API_KEY"
+    ]
+  }
+}

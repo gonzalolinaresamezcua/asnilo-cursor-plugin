@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">ASNILO</title>
+  <rect width="512" height="512" rx="112" fill="#080a0f"/>
+  <path d="M112 354 230 112h52l118 242h-68l-22-50H202l-22 50h-68Zm116-108h56l-28-65-28 65Z" fill="#79f2c0"/>
+  <path d="M326 113h74v74h-30v-23l-72 72-22-22 72-72h-22v-29Z" fill="#ffffff"/>
+</svg>
